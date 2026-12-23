@@ -1,0 +1,6 @@
+{
+  "name": "Termdesk",
+  "description": "Academic planner for students to organize assignments, exam countdowns, priority-sorted deadlines, daily study schedules, and calendar sync via standard .ics import and export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
